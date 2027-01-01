@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# VS Code local workspace settings
+.vscode/
+
+# Python Environment
+.venv
